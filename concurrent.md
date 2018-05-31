@@ -39,6 +39,7 @@ public class LimitedSyncArgTaskDemo {
 
         // 等待任务执行完成后停止
         syncArgTaskDemo.stop();
+        s_logger.info("\n{}", LimitedSyncArgTask.printMetric(syncArgTaskDemo, 0));
     }
 }
 ```
@@ -86,6 +87,7 @@ public class LimitedAsyncArgTaskTest {
 
         // 等待任务执行完成后停止
         asyncTaskDemo.stop();
+        s_logger.info("\n{}", LimitedAsyncArgTask.printMetric(asyncTaskDemo, 0));
     }
 }
 ```
