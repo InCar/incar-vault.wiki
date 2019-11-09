@@ -30,7 +30,8 @@ public class LimitedSyncArgTaskDemo {
 
         // 创建任务执行对象,并设置最大并发数
         LimitedSyncArgTask<Integer> syncArgTaskDemo = new LimitedSyncArgTask<>(taskDemo);
-        syncArgTaskDemo.setMax(4);
+        syncArgTaskDemo.setMax(4); // 最大并发数
+        syncArgTaskDemo.setCapacity(1000*1000); // 最大排队任务容量,不设置则没有限制
 
         // 提交100个任务
         for(int i=1;i<=100;i++){
